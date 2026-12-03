@@ -1,0 +1,7 @@
+# Working notes and tooling files that are not part of the website
+docs
+.impeccable
+.claude
+PRODUCT.md
+AGENTS.md
+tsconfig.tsbuildinfo

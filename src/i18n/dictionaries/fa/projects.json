@@ -1,0 +1,35 @@
+{
+  "title": "پروژه‌ها",
+  "eyebrow": "نمونه‌کارهای منتخب",
+  "labels": {
+    "kind": {
+      "company": "پروژه شرکتی",
+      "freelance": "پروژه فریلنسری",
+      "competition": "مسابقه"
+    },
+    "repo": "سورس کد",
+    "demo": "دموی آنلاین"
+  },
+  "items": {
+    "llm-chatbot": {
+      "title": "چت‌بات LLM",
+      "highlight": "",
+      "summary": "ورک‌فلوهای LangGraph برای ارکستریشن ابزارها و state مکالمه، مانیتورینگ trace‌ها، latency و هزینه با Langfuse، و دسترسی مبتنی بر نقش به ابزارها و داده‌ها"
+    },
+    "digikala-hackathon": {
+      "title": "هکاتون هوش مصنوعی Digikala",
+      "highlight": "رتبه ۱۲",
+      "summary": "دسته‌بندی متن، پیش‌بینی فروش، تحلیل فعالیت کاربران و سیستم پیشنهاددهنده"
+    },
+    "breast-cancer-yolo": {
+      "title": "تشخیص سرطان سینه",
+      "highlight": "دقت ۰٫۶۴",
+      "summary": "مدل YOLO فاین‌تیون‌شده برای دسته‌بندی تومور سینه در Kaggle"
+    },
+    "wrestling-hackathon": {
+      "title": "هکاتون فیتو × فدراسیون کشتی ایران",
+      "highlight": "همکاری ۵‌ماهه",
+      "summary": "همکاری پنج‌ماهه با فدراسیون کشتی ایران بعد از هکاتون فیتو"
+    }
+  }
+}

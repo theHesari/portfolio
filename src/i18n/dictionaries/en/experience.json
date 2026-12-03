@@ -1,0 +1,55 @@
+{
+  "title": "Experience",
+  "eyebrow": "Where I've worked",
+  "items": {
+    "dgshahr": {
+      "role": "Data Analyst & Data Scientist",
+      "company": "DGShahr",
+      "period": "Oct 2024 – now",
+      "summary": "A lending technology platform by Shahr Bank",
+      "bullets": [
+        "Built an ensemble AI credit scoring system (F1-score 48%) for early detection of risky borrowers, reducing the NPL rate by 34%",
+        "Monitored risk detection with Prometheus and Grafana dashboards, cutting response time from 5s to 900ms",
+        "Developed and deployed ML models for payment prediction",
+        "Combined payment behavior with SAMAT credit results to identify high-potential non-borrowers for conversion",
+        "Developed AI-powered marketing agents with ADK, FastAPI, Redis and Celery",
+        "Built real-time pipelines and health-check metrics with Airflow to monitor business-critical flows",
+        "Developed a monitoring app for the Collection team (KPIs, reporting and trends), built for back-office integration",
+        "Designed role-based Metabase dashboards for 5+ teams and 40+ agents with user-level KPI views",
+        "Automated reporting and historical data pipelines with Python, SQL, n8n and Airflow for trend analysis",
+        "Built ClickHouse materialized views that pre-aggregate data and speed up dashboard and report queries"
+      ]
+    },
+    "freelance": {
+      "role": "Freelance AI Engineer, chatbot development",
+      "company": "Freelance",
+      "period": "",
+      "summary": "",
+      "bullets": [
+        "Built an LLM chatbot with LangGraph, orchestrating tool-calling workflows and conversation state",
+        "Monitored LLM traces, latency and cost with Langfuse, and built role-based permissions for tools and data"
+      ]
+    },
+    "finitx": {
+      "role": "Machine Learning Engineer",
+      "company": "FinitX",
+      "period": "Apr 2023 – Mar 2024",
+      "summary": "An AI-focused company offering consulting and solutions across sectors such as e-commerce and healthcare",
+      "bullets": [
+        "Led GenAI proof-of-concept R&D (including diffusion models) for e-commerce: problem framing, data prep, evaluation and resourcing",
+        "Improved healthcare and real-estate LLM chatbots through testing, code reviews and prompt engineering",
+        "Deployed ML models on AWS, integrated APIs and optimized PostgreSQL queries for data integrity"
+      ]
+    },
+    "launchpath": {
+      "role": "Web Developer",
+      "company": "Launchpath",
+      "period": "Feb 2020 – Feb 2023",
+      "summary": "A startup factory providing commercialization and software services for entrepreneurs",
+      "bullets": [
+        "Turned client requirements into brand identities, from concept and visual design to the finished website, working with marketing and content teams",
+        "Built responsive websites for startups in healthcare, business consulting and smart greenhouses"
+      ]
+    }
+  }
+}

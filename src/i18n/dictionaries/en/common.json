@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "title": "Nazanin Hesari — Data Scientist & ML Engineer",
+    "description": "Portfolio of Nazanin Hesari: end-to-end ML and LLM systems, data pipelines and AI agents in production."
+  },
+  "brand": "Nazanin Hesari",
+  "skip": "Skip to content",
+  "nav": {
+    "label": "Main",
+    "about": "About",
+    "experience": "Experience",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "language": {
+    "target": "فارسی"
+  },
+  "menu": {
+    "open": "Open menu",
+    "close": "Close menu"
+  },
+  "footer": {
+    "text": "© 2026 Nazanin Hesari"
+  }
+}

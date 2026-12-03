@@ -1,0 +1,35 @@
+{
+  "title": "Skills",
+  "eyebrow": "What I work with",
+  "groups": {
+    "ml": "Machine learning",
+    "llm": "LLMs & agents",
+    "data": "Data engineering",
+    "backend": "Backend & web",
+    "viz": "Analytics & monitoring",
+    "design": "Design"
+  },
+  "extra": {
+    "ml": [
+      "Statistics"
+    ],
+    "llm": [
+      "LLMs",
+      "Prompt engineering",
+      "Vector databases"
+    ],
+    "data": [
+      "Web scraping",
+      "Database design"
+    ],
+    "backend": [
+      "REST APIs"
+    ],
+    "viz": [
+      "Storytelling"
+    ],
+    "design": [
+      "Brand identity design"
+    ]
+  }
+}

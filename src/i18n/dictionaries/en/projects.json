@@ -1,0 +1,35 @@
+{
+  "title": "Projects",
+  "eyebrow": "Selected work",
+  "labels": {
+    "kind": {
+      "company": "Company project",
+      "freelance": "Freelance project",
+      "competition": "Competition"
+    },
+    "repo": "Source code",
+    "demo": "Live demo"
+  },
+  "items": {
+    "llm-chatbot": {
+      "title": "LLM chatbot",
+      "highlight": "",
+      "summary": "LangGraph workflows that orchestrate tools and conversation state, with Langfuse tracking traces, latency and cost, and role-based access to tools and data"
+    },
+    "digikala-hackathon": {
+      "title": "Digikala AI Hackathon",
+      "highlight": "Ranked 12th",
+      "summary": "Text classification, sales prediction, user activity analysis and a recommendation system"
+    },
+    "breast-cancer-yolo": {
+      "title": "Breast cancer detection",
+      "highlight": "0.64 accuracy",
+      "summary": "A fine-tuned YOLO model for breast tumor classification on Kaggle"
+    },
+    "wrestling-hackathon": {
+      "title": "Fito Hackathon × Iran Wrestling Federation",
+      "highlight": "5-month collaboration",
+      "summary": "A five-month collaboration with the Iran Wrestling Federation after the Fito Hackathon"
+    }
+  }
+}

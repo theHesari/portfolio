@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "title": "نازنین حصاری | Data Scientist & ML Engineer",
+    "description": "نمونه‌کارهای نازنین حصاری: سیستم‌های End-to-End در حوزه ML و LLM، پایپ‌لاین‌های داده و ایجنت‌های هوش مصنوعی در پروداکشن."
+  },
+  "brand": "نازنین حصاری",
+  "skip": "پرش به محتوا",
+  "nav": {
+    "label": "منوی اصلی",
+    "about": "درباره من",
+    "experience": "سوابق کاری",
+    "skills": "مهارت‌ها",
+    "projects": "پروژه‌ها",
+    "contact": "تماس"
+  },
+  "language": {
+    "target": "English"
+  },
+  "menu": {
+    "open": "باز کردن منو",
+    "close": "بستن منو"
+  },
+  "footer": {
+    "text": "© ۱۴۰۵ نازنین حصاری"
+  }
+}

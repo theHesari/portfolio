@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# working notes and local tooling, not part of the website
+/.claude/
+/.impeccable/
+/docs/
+/PRODUCT.md

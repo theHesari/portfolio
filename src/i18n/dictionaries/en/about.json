@@ -1,0 +1,15 @@
+{
+  "title": "About me",
+  "eyebrow": "Who I am",
+  "paragraphs": [
+    "I'm a data scientist and ML engineer with 3+ years of experience building end-to-end ML and LLM systems. At DGShahr, a lending platform by Shahr Bank, I work on credit-risk modeling, automated data pipelines and AI agents that turn data into business decisions.",
+    "I started in web development and brand identity design, taking brands from the first idea all the way to a finished website. In 2023 I moved into machine learning, first at FinitX on GenAI prototypes and LLM chatbots, then into credit risk and data science at DGShahr. That background still shapes how I work: I like shipping complete products, with the model, the API, the dashboard and the monitoring, not just notebooks."
+  ],
+  "interestsTitle": "What I'm into",
+  "interests": [
+    "Predicting and Optimizing with ML models",
+    "LLM agents and chatbots",
+    "MLOps and monitoring",
+    "Telling stories with data"
+  ]
+}
