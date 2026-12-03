@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nazanin Hesari — Portfolio
 
-## Getting Started
+A bilingual (English / Persian, with full RTL) personal portfolio built with
+Next.js (App Router), TypeScript and Tailwind CSS v4.
 
-First, run the development server:
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
+npm test           # content + i18n checks (Vitest)
+npm run typecheck
+npm run lint
+npm run build && npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+On Vercel the canonical URLs, sitemap and structured data use the project's
+production URL automatically. For a custom domain, set `NEXT_PUBLIC_SITE_URL`
+(for example `https://your-domain.com`) before building.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## How it is organised
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+  app/[lang]/          layout + page (the page only composes sections)
+  components/
+    ui/                small shared pieces (Section, Tag, TagList, Logo, ...)
+    layout/            Header, NavLinks, MobileMenu, LanguageSwitcher, Footer
+    sections/<name>/   one folder per section; sections only receive props
+    seo/               structured data
+  data/                language-neutral facts: tools, links, ids
+  i18n/                config, getDictionary, dictionaries/{en,fa}/<section>.json
+  types/               content + dictionary types
+  lib/                 fonts, site URL, small helpers
+  proxy.ts             redirects "/" to the visitor's language
+```
 
-## Learn More
+Rule of the project: **no file over 150 lines**. Text lives only in the
+dictionaries; facts that do not change between languages live in `data/`.
 
-To learn more about Next.js, take a look at the following resources:
+## Common edits
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Add a project:** add an entry to `src/data/projects.ts`, add its text
+  (title, highlight, summary) to **both** `projects.json` files, and add the id
+  to `ProjectId` in `src/types/content.ts`. When a public repo or demo exists,
+  set `repoUrl` / `demoUrl` and the card shows the links.
+- **Add a job:** same pattern with `src/data/experience.ts` and
+  `experience.json`.
+- **Change a color:** the brand tokens are at the top of `src/app/globals.css`.
+- **Change contact details:** `src/data/socials.ts`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+`npm test` fails if the two languages drift apart, if a project has no copy, or
+if a placeholder contact link slips back in.
 
-## Deploy on Vercel
+## Design
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Direction: an analyst's ledger desk, in the colours of the logo. Paper (`#f7f3f8`),
+ink (`#1f1523`), and one flat plum accent (`#8247a2`, from the channel logo) used
+only for the primary action, the current section and the key figure. Type is IBM Plex Sans and IBM Plex Mono for
+English and Estedad for Persian. The logo is the dots-and-pill mark, flat, and
+the same mark opens every section.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+All tokens are at the top of `src/app/globals.css`. Motion is one short
+fade-and-rise on load; there is no scroll animation.
+
+The hero bars draw two figures from the CV to scale (`src/data/results.ts`).
+Change a number there and the bar follows; the text beside it is in
+`hero.results` in the dictionaries.
+
+The visual pass followed the [unslop](https://github.com/heydamir/unslop) skill
+by Damir Sokolovsky (CC BY 4.0).
+
+**Truth rules.** A project lists only tools the CV names for that project, and a
+project with no figure has no highlight. `npm test` fails if the two languages
+drift apart or a placeholder contact slips back in.
