@@ -14,8 +14,9 @@ npm run lint
 npm run build && npm start
 ```
 
-On Vercel the canonical URLs, sitemap and structured data use the project's
-production URL automatically. For a custom domain, set `NEXT_PUBLIC_SITE_URL`
+On Vercel or Netlify the canonical URLs, sitemap and structured data use the
+site's own address automatically (`netlify.toml` also pins Node 22 and redirects
+`/` to `/fa` or `/en` by browser language). For a custom domain, set `NEXT_PUBLIC_SITE_URL`
 (for example `https://your-domain.com`) before building.
 
 ## How it is organised
